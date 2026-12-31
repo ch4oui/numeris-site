@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="description" content="A plain-language explanation of what Numeris stores, what GitHub Pages logs, and how support messages are handled.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; upgrade-insecure-requests">
     <title>Privacy, in plain English · Numeris</title>
     <link rel="stylesheet" href="site.css">
     <script src="support-contact.js" defer></script>
@@ -13,8 +13,10 @@
   <body class="privacy-page">
     <!-- Keep the numbered sections and shared neo-brutalist site styling. Visual edits must preserve this layout. Update privacy copy only when explicitly requested. -->
     <main>
-      <nav aria-label="Numeris pages">
-        <a href="index.html">Numeris</a>
+      <nav aria-label="Numeris information">
+        <a href="index.html">Home</a>
+        <a href="help.html">Help</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
         <a href="terms.html">Terms</a>
         <a href="support.html">Support</a>
       </nav>
@@ -39,10 +41,11 @@
         <p>Some screens also contain sample content. Sample activity is separate from your locally recorded practice.</p>
       </section>
 
-      <section class="privacy-section" aria-labelledby="app-collection">
+      <section class="privacy-section" id="privacy-choices" aria-labelledby="app-collection">
         <p class="section-number">02 / App services</p>
         <h2 id="app-collection">What the app sends</h2>
         <p>The current app project has no account system or Numeris-operated backend. It does not send your profile, settings, practice progress, or session summaries to a Numeris server. The project does not configure an analytics or advertising service.</p>
+        <p>Privacy-choice preferences are saved on this device. No analytics service is configured in this build. In-app access, export, and deletion controls are not available in this build.</p>
         <p>If the app’s data practices or third-party services change, I’ll update this page and the App Store privacy information for the relevant version.</p>
       </section>
 
@@ -71,7 +74,13 @@
         <p>Have a question about privacy, or a suggestion for Numeris? I’d love to hear from you. Email me at <button class="email-reveal" type="button" data-email-reveal aria-controls="privacy-email">Show support email</button><span id="privacy-email" class="email-output" aria-live="polite"></span><noscript> Email: sami-chaoui at hotmail dot com.</noscript></p>
       </section>
 
-      <footer><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="index.html">Numeris information</a></footer>
+      <footer><nav aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="help.html">Help</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </nav></footer>
     </main>
   </body>
 </html>

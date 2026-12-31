@@ -1,2 +1,1 @@
-
-This repository contains the public Numeris privacy, terms, and support site.
+This repository contains the public Numeris help, privacy, terms, and support site.

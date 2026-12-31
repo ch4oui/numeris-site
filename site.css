@@ -34,6 +34,39 @@ footer { margin-top: 40px; }
 .email-reveal { padding: 4px 8px; border: 2px solid #171717; border-radius: 8px; color: #171717; background: #d8f36b; cursor: pointer; }
 .email-output { display: inline-block; margin-left: 8px; }
 
+.privacy-section,
+.privacy-contact {
+  margin-top: 28px;
+  padding: 18px 20px;
+  border: 2px solid #171717;
+  border-radius: 14px;
+  background: #fffdf8;
+  box-shadow: 5px 5px 0 #171717;
+}
+
+.privacy-page .section-number {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 3px 8px;
+  border: 2px solid #171717;
+  border-radius: 6px;
+  background: #d8f36b;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+.privacy-section h2,
+.privacy-contact h2 {
+  margin: 0 0 10px;
+}
+
+.privacy-section p:last-child,
+.privacy-contact p:last-child {
+  margin-bottom: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }
 }

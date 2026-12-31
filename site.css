@@ -34,6 +34,18 @@ footer { margin-top: 40px; }
 .email-reveal { padding: 4px 8px; border: 2px solid #171717; border-radius: 8px; color: #171717; background: #d8f36b; cursor: pointer; }
 .email-output { display: inline-block; margin-left: 8px; }
 
+.privacy-summary {
+  margin-top: 28px;
+  padding: 18px 20px;
+  border: 2px solid #171717;
+  border-radius: 14px;
+  background: #d8f36b;
+  box-shadow: 5px 5px 0 #171717;
+}
+
+.privacy-summary .eyebrow { margin: 0 0 10px; }
+.privacy-summary p:last-child { margin-bottom: 0; }
+
 .privacy-section,
 .privacy-contact {
   margin-top: 28px;

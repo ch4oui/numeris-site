@@ -10,34 +10,51 @@
     <link rel="stylesheet" href="site.css">
     <script src="support-contact.js" defer></script>
   </head>
-  <body>
-    <!-- Keep this page on the shared neo-brutalist layout. Copy edits must preserve the simple structure and shared site.css styling. Change layout or add page-specific styles only when the user explicitly requests a design change. -->
+  <body class="privacy-page">
     <main>
       <nav aria-label="Numeris pages"><a href="index.html">Numeris information</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></nav>
       <p class="eyebrow">Last updated 31 December 2026</p>
       <h1>Privacy policy</h1>
       <p>Hi, I’m Sami. I make Numeris, and I want to be clear about what happens to your information when you use the app or this site.</p>
 
-      <h2>Information stored by the app</h2>
-      <p>The app saves the profile name you enter, your settings, practice progress, and summaries of completed practice sessions on your device. Settings include appearance, answer formats, timers, reminders, and saved privacy choices.</p>
-      <p>Some screens also contain sample content. Sample activity is separate from your locally recorded practice.</p>
+      <section class="privacy-section" aria-labelledby="app-data">
+        <p class="section-number">01 / In the app</p>
+        <h2 id="app-data">Information stored by the app</h2>
+        <p>The app saves the profile name you enter, your settings, practice progress, and summaries of completed practice sessions on your device. Settings include appearance, answer formats, timers, reminders, and saved privacy choices.</p>
+        <p>Some screens also contain sample content. Sample activity is separate from your locally recorded practice.</p>
+      </section>
 
-      <h2>Information sent by the app</h2>
-      <p>The current app project has no account system or Numeris-operated backend. It does not send your profile, settings, practice progress, or session summaries to a Numeris server. The project does not configure an analytics or advertising service.</p>
-      <p>If the app’s data practices or third-party services change, I’ll update this page and the App Store privacy information for the relevant version.</p>
+      <section class="privacy-section" aria-labelledby="app-collection">
+        <p class="section-number">02 / App services</p>
+        <h2 id="app-collection">Information sent by the app</h2>
+        <p>The current app project has no account system or Numeris-operated backend. It does not send your profile, settings, practice progress, or session summaries to a Numeris server. The project does not configure an analytics or advertising service.</p>
+        <p>If the app’s data practices or third-party services change, I’ll update this page and the App Store privacy information for the relevant version.</p>
+      </section>
 
-      <h2>Information handled by this website</h2>
-      <p>This site is hosted by GitHub Pages. GitHub logs and stores visitors’ IP addresses for security. GitHub explains its handling in its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy Statement</a>. This site has no analytics service, advertising code, or contact form.</p>
+      <section class="privacy-section" aria-labelledby="website-data">
+        <p class="section-number">03 / This website</p>
+        <h2 id="website-data">Information handled by this website</h2>
+        <p>This site is hosted by GitHub Pages. GitHub logs and stores visitors’ IP addresses for security. GitHub explains its handling in its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy Statement</a>. This site has no analytics service, advertising code, or contact form.</p>
+      </section>
 
-      <h2>Support messages</h2>
-      <p>If you email support, I receive your email address, your message, and anything else you include. I use it to reply and handle your request. Your email provider may also process the message to deliver and store it.</p>
-      <p>I keep support messages while they’re needed to handle the request and related follow-up. You can email me to ask for a support message to be deleted.</p>
+      <section class="privacy-section" aria-labelledby="support-messages">
+        <p class="section-number">04 / Support</p>
+        <h2 id="support-messages">Support messages</h2>
+        <p>If you email support, I receive your email address, your message, and anything else you include. I use it to reply and handle your request. Your email provider may also process the message to deliver and store it.</p>
+        <p>I keep support messages while they’re needed to handle the request and related follow-up. You can email me to ask for a support message to be deleted.</p>
+      </section>
 
-      <h2>Changing or deleting information</h2>
-      <p>App profile and preference values stay in local device storage until you change them or remove the app’s device data. There is no account server holding your practice history, and no remote data-deletion request is needed for that local data.</p>
+      <section class="privacy-section" aria-labelledby="retention">
+        <p class="section-number">05 / Your information</p>
+        <h2 id="retention">Changing or deleting information</h2>
+        <p>App profile and preference values stay in local device storage until you change them or remove the app’s device data. There is no account server holding your practice history, and no remote data-deletion request is needed for that local data.</p>
+      </section>
 
-      <h2>Questions, ideas, or feedback?</h2>
-      <p>Have a question about privacy, or a suggestion for Numeris? I’d love to hear from you. Email me at <button class="email-reveal" type="button" data-email-reveal aria-controls="privacy-email">Show support email</button><span id="privacy-email" class="email-output" aria-live="polite"></span><noscript> Email: sami-chaoui at hotmail dot com.</noscript></p>
+      <section class="privacy-contact" aria-labelledby="contact">
+        <p class="section-number">06 / Get in touch</p>
+        <h2 id="contact">Questions, ideas, or feedback?</h2>
+        <p>Have a question about privacy, or a suggestion for Numeris? I’d love to hear from you. Email me at <button class="email-reveal" type="button" data-email-reveal aria-controls="privacy-email">Show support email</button><span id="privacy-email" class="email-output" aria-live="polite"></span><noscript> Email: sami-chaoui at hotmail dot com.</noscript></p>
+      </section>
 
       <footer><a href="terms.html">Terms</a> · <a href="support.html">Support</a></footer>
     </main>
